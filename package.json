@@ -1,0 +1,11 @@
+{
+  "name": "art-is-power",
+  "private": true,
+  "scripts": {
+    "extract": "python scripts/extract_pdf_images.py",
+    "build": "python scripts/build_site.py",
+    "prestart": "npm run build",
+    "start": "npx --yes serve . -l 8080",
+    "dev": "npm start"
+  }
+}
